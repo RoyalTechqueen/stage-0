@@ -18,7 +18,7 @@ https://github.com/RoyalTechqueen/stage-0
 ## 🧩 How to Run Locally
 1. Clone the repository:
    ```bash
-   git clone https://github.com/RoyalTechqueen/profile-card.git
+  git clone https://github.com/RoyalTechqueen/stage-0.git
 
 
 ## Note:
